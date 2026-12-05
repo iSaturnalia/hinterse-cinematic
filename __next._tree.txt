@@ -1,0 +1,6 @@
+:HL["/hinterse-cinematic/_next/static/chunks/43u4zaqrvsna-.css","style"]
+:HL["/hinterse-cinematic/_next/static/media/space_grotesk-s.p.092gko6h6levo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hinterse-cinematic/_next/static/chunks/0_xgjg1i7lk9h.css","style"]
+:HL["/hinterse-cinematic/cinematic/hero/porsche-front-640.webp","image",{"imageSrcSet":"/hinterse-cinematic/cinematic/hero/porsche-front-640.webp 640w, /hinterse-cinematic/cinematic/hero/porsche-front-960.webp 960w, /hinterse-cinematic/cinematic/hero/porsche-front-1080.webp 1080w, /hinterse-cinematic/cinematic/hero/porsche-front-1280.webp 1280w, /hinterse-cinematic/cinematic/hero/porsche-front-1648.webp 1648w","imageSizes":"(max-width: 760px) 124vw, (max-width: 900px) and (orientation: portrait) 124vw, (min-width: 1840px) 1600px, 87vw","fetchPriority":"high"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"y6sF8YtjGgrOEV9JiIN84","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
