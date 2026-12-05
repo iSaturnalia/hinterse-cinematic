@@ -1,0 +1,98 @@
+.ce-header a[aria-current=location],
+.hs-menu-dialog a[aria-current=location] {
+  color: var(--color-text);
+  text-decoration: underline var(--color-accent);
+  text-underline-offset: .4em;
+}
+
+.ce-header .hs-desktop-nav { gap: clamp(.55rem, 1.3vw, 1.35rem); }
+
+.ce-film-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 20;
+  height: 2px;
+  pointer-events: none;
+  background: #09090983;
+}
+
+.ce-film-progress i {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: scaleX(0);
+  transform-origin: left center;
+  background: var(--color-accent);
+}
+
+.ce-chapter-trigger {
+  position: fixed;
+  z-index: 20;
+  top: max(.65rem, env(safe-area-inset-top));
+  right: max(.8rem, env(safe-area-inset-right));
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: max(44px, var(--target-min));
+  max-width: calc(100vw - 1.6rem);
+  padding: .36rem .7rem;
+  border: var(--stroke-thin) solid var(--color-border);
+  background: #090909f5;
+  color: var(--color-text);
+  font: 500 .87rem/1.2 var(--font-technical), sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.ce-chapter-trigger[hidden] { display: none; }
+.ce-chapter-trigger svg { flex: none; width: 1.15rem; height: 1.15rem; }
+.ce-chapter-number { color: var(--color-text-secondary); font-variant-numeric: tabular-nums; }
+
+@media (max-width: 1180px) {
+  .ce-header .hs-desktop-nav { display: none; }
+  .ce-header .hs-header-action { margin-inline-start: auto; }
+  .ce-header .hs-menu-trigger { margin-inline-start: 0; display: grid; }
+  .ce-static-nav { display: flex; }
+}
+
+@media (max-width: 900px) {
+  .ce-header .hs-menu-trigger { margin-inline-start: auto; }
+}
+
+.ce-comparison-arrival,
+.ce-config-arrival {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  background: linear-gradient(113deg, #090909, #090909da 38%, #09090918 84%);
+}
+
+.ce-config-arrival {
+  background: radial-gradient(ellipse at 63% 55%, #0909092e 7%, #090909e8 78%);
+}
+
+.ce-comparison-stage[data-comparison-manual] .ce-comparison-arrival,
+.ce-config-stage[data-config-operated] .ce-config-arrival { visibility: hidden; }
+
+.ce-contact { position: relative; isolation: isolate; }
+
+.ce-contact-light {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 19% 23%, #c326301f, transparent 53%);
+}
+
+.ce-chapter-trigger,
+.ce-chapter-menu a,
+.ce-chapter-menu button { -webkit-tap-highlight-color: transparent; }
+
+.ce-chapter-menu .hs-menu-top {
+  margin-block-end: clamp(1.1rem, 3.2svh, 2.8rem);
+  padding-block-end: var(--space-4);
+}
+
+.ce-chapter-menu nav { margin-block: var(--space-3) var(--space-5); }
+.ce-chapter-menu nav a { min-block-size: clamp(3.35rem, 7.1svh, 4.65rem); }

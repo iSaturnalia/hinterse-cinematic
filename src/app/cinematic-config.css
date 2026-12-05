@@ -1,0 +1,217 @@
+.ce-config-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 2.8fr) minmax(14rem, 1fr);
+  gap: var(--grid-gap);
+  align-items: center;
+}
+
+.ce-config-figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.ce-config-stage {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1672 / 941;
+  overflow: hidden;
+  background: var(--color-surface);
+}
+
+.ce-config-camera,
+.ce-config-frame,
+.ce-config-exit-shade {
+  position: absolute;
+  inset: 0;
+}
+
+.ce-config-camera { transform-origin: 50% 56%; }
+
+.ce-config-exit-shade {
+  background: linear-gradient(180deg, #09090938, var(--color-surface));
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ce-config-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Shared crop keeps the aligned side photographs covering the stage. */
+.ce-config-frame[data-perspective=side] img {
+  translate: var(--paint-align-x, 0%) var(--paint-align-y, 0%);
+  scale: 1.025;
+}
+
+.ce-config-frame[data-variant=silber] { --paint-align-x: .16%; --paint-align-y: -.56%; }
+.ce-config-frame[data-variant=weiss] { --paint-align-x: .08%; --paint-align-y: -.56%; }
+.ce-config-frame[data-variant=mattschwarz] { --paint-align-y: -.84%; }
+
+.ce-config-frame[data-unavailable] { visibility: hidden; }
+
+.ce-config-frame--incoming,
+.ce-config-frame--pending {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ce-config-paint-light {
+  position: absolute;
+  inset: 8% auto 13% -6%;
+  width: 14%;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent, #e0e9f360 44%, #eff6fd 50%, #cedef2a3 53%, transparent);
+  mask-image: radial-gradient(ellipse at 50% 45%, #000 14%, #0009 48%, transparent 76%);
+  mix-blend-mode: screen;
+}
+
+.ce-config-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-3);
+  min-height: 2.75rem;
+  padding-block: var(--space-3);
+  border-block-end: var(--stroke-thin) solid var(--color-border);
+  color: var(--color-text-secondary);
+  font: 500 var(--type-caption)/1.4 var(--font-technical), sans-serif;
+  letter-spacing: .085em;
+  text-transform: uppercase;
+}
+
+.ce-config-angle {
+  color: var(--color-text);
+  text-decoration: underline var(--color-accent);
+  text-underline-offset: .35em;
+}
+
+.ce-config-fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: var(--space-4);
+  border: var(--stroke-thin) solid var(--color-border);
+  color: var(--color-text-secondary);
+  text-align: center;
+  font: 500 1rem/1.45 var(--font-technical), sans-serif;
+}
+
+.ce-config-controls {
+  min-width: 0;
+  padding-block: var(--space-4);
+  border-block: var(--stroke-thin) solid var(--color-border);
+}
+
+.ce-config-paints {
+  display: grid;
+  gap: var(--space-3);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.ce-config-paints legend {
+  margin-bottom: var(--space-2);
+  padding: 0;
+  color: var(--color-text);
+  font: 500 var(--type-control)/1.3 var(--font-technical), sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.ce-config-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1px;
+}
+
+.ce-config-swatches label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--target-min);
+  height: var(--target-min);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ce-config-swatches label:has(input:disabled) { cursor: default; }
+
+.ce-config-swatches input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ce-config-swatch {
+  width: 1.65rem;
+  aspect-ratio: 1;
+  border: 1px solid var(--color-control-border);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ce-config-swatch[data-paint=graphit] { background: linear-gradient(140deg, #686c72, #303237); }
+.ce-config-swatch[data-paint=racing-red] { background: linear-gradient(140deg, #d93440, #85131f); }
+.ce-config-swatch[data-paint=silber] { background: linear-gradient(140deg, #d8dadd, #85888d); }
+.ce-config-swatch[data-paint=weiss] { background: #e9e9eb; }
+.ce-config-swatch[data-paint=mattschwarz] { background: #222224; }
+
+.ce-config-swatches input:checked + .ce-config-swatch {
+  outline: var(--stroke-thin) solid var(--color-text);
+  outline-offset: 3px;
+}
+
+.ce-config-swatches input:focus-visible + .ce-config-swatch {
+  outline: var(--focus-width) solid var(--color-focus);
+  outline-offset: 5px;
+}
+
+.ce-config-paint-name,
+.ce-config-feedback p,
+.ce-config-noscript { margin: 0; }
+
+.ce-config-paint-name { font: 600 1.125rem/1.25 var(--font-technical), sans-serif; }
+
+.ce-config-feedback,
+.ce-config-noscript {
+  color: var(--color-text-secondary);
+  font: 400 var(--type-caption)/1.4 var(--font-technical), sans-serif;
+}
+
+.ce-config-feedback { min-height: 1.4em; }
+
+.ce-config-retry {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  padding-inline: 0;
+  color: var(--color-text);
+  text-decoration: underline var(--color-accent);
+  text-underline-offset: .25em;
+}
+
+.ce-config-paints .hs-action { padding-inline: var(--space-3); }
+
+@media (max-width: 1000px) {
+  .ce-config-grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+  .ce-config-break { display: none; }
+  .ce-config-controls { max-width: 26rem; width: 100%; }
+}
+
+@media (max-width: 500px) {
+  .ce-config-caption { font-size: .6875rem; letter-spacing: .06em; }
+}

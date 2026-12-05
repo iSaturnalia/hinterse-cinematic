@@ -1,0 +1,1006 @@
+{
+  "hero/porsche-front": {
+    "source": "assets/hero/porsche-front.png",
+    "original": "assets/originals/hero/porsche-front.png",
+    "sourceStatus": "approved reference",
+    "role": "hero",
+    "status": "ready",
+    "width": 1672,
+    "height": 941,
+    "alt": "Graphitfarbener Porsche 911 GT3 RS von vorn mit leuchtenden Scheinwerfern",
+    "variants": [
+      {
+        "src": "/cinematic/hero/porsche-front-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 27236
+      },
+      {
+        "src": "/cinematic/hero/porsche-front-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 53196
+      },
+      {
+        "src": "/cinematic/hero/porsche-front-1080.webp",
+        "width": 1080,
+        "height": 608,
+        "bytes": 64554
+      },
+      {
+        "src": "/cinematic/hero/porsche-front-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 84208
+      },
+      {
+        "src": "/cinematic/hero/porsche-front-1648.webp",
+        "width": 1648,
+        "height": 927,
+        "bytes": 122604
+      }
+    ]
+  },
+  "hero/porsche-three-quarter": {
+    "source": "assets/hero/porsche-three-quarter.png",
+    "original": "assets/originals/hero/porsche-three-quarter.png",
+    "sourceStatus": "approved reference",
+    "role": "hero",
+    "status": "duplicate",
+    "width": 1672,
+    "height": 941,
+    "alt": "Porsche 911 GT3 RS in frontaler Dreiviertelansicht",
+    "variants": [],
+    "duplicateOf": "collection/01-porsche-911-gt3-rs"
+  },
+  "before-after/original-silver": {
+    "source": "assets/before-after/original-silver.png",
+    "original": "assets/originals/before-after/original-silver.png",
+    "sourceStatus": "approved",
+    "role": "before-after",
+    "status": "registered-comparison",
+    "width": 1672,
+    "height": 941,
+    "alt": "Silberner Porsche im Seitenprofil mit gelben Bremssätteln",
+    "variants": [
+      {
+        "src": "/cinematic/before-after/original-silver-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 37066
+      },
+      {
+        "src": "/cinematic/before-after/original-silver-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 75280
+      },
+      {
+        "src": "/cinematic/before-after/original-silver-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 120700
+      },
+      {
+        "src": "/cinematic/before-after/original-silver-1648.webp",
+        "width": 1648,
+        "height": 927,
+        "bytes": 173456
+      }
+    ],
+    "derivation": {
+      "offsetOn800pxGrid": [
+        1,
+        1
+      ],
+      "canvas": [
+        1672,
+        941
+      ]
+    }
+  },
+  "before-after/hinterse-graphite": {
+    "source": "assets/before-after/hinterse-graphite.png",
+    "original": "assets/originals/before-after/hinterse-graphite.png",
+    "sourceStatus": "approved",
+    "role": "before-after",
+    "status": "registered-comparison",
+    "width": 1671,
+    "height": 941,
+    "alt": "Graphitfarbener Porsche im Seitenprofil mit roten Bremssätteln",
+    "variants": [
+      {
+        "src": "/cinematic/before-after/hinterse-graphite-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 32976
+      },
+      {
+        "src": "/cinematic/before-after/hinterse-graphite-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 64838
+      },
+      {
+        "src": "/cinematic/before-after/hinterse-graphite-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 101054
+      },
+      {
+        "src": "/cinematic/before-after/hinterse-graphite-1648.webp",
+        "width": 1648,
+        "height": 927,
+        "bytes": 147380
+      }
+    ],
+    "derivation": {
+      "offsetOn800pxGrid": [
+        0,
+        0
+      ],
+      "canvas": [
+        1672,
+        941
+      ]
+    }
+  },
+  "configurator/silver-metallic": {
+    "source": "assets/configurator/silver-metallic.png",
+    "original": "assets/originals/configurator/silver-metallic.png",
+    "sourceStatus": "approved",
+    "role": "configurator",
+    "status": "ready",
+    "width": 1670,
+    "height": 941,
+    "alt": "Porsche 911 GT3 RS in Silbermetallic",
+    "variants": [
+      {
+        "src": "/cinematic/configurator/silver-metallic-640.webp",
+        "width": 640,
+        "height": 361,
+        "bytes": 33642
+      },
+      {
+        "src": "/cinematic/configurator/silver-metallic-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 66806
+      },
+      {
+        "src": "/cinematic/configurator/silver-metallic-1280.webp",
+        "width": 1280,
+        "height": 721,
+        "bytes": 103752
+      },
+      {
+        "src": "/cinematic/configurator/silver-metallic-1648.webp",
+        "width": 1648,
+        "height": 929,
+        "bytes": 145962
+      }
+    ]
+  },
+  "configurator/graphite-metallic": {
+    "source": "assets/configurator/graphite-metallic.png",
+    "original": "assets/originals/configurator/graphite-metallic.png",
+    "sourceStatus": "approved",
+    "role": "configurator",
+    "status": "ready",
+    "width": 1672,
+    "height": 941,
+    "alt": "Porsche 911 GT3 RS in Graphitmetallic",
+    "variants": [
+      {
+        "src": "/cinematic/configurator/graphite-metallic-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 32496
+      },
+      {
+        "src": "/cinematic/configurator/graphite-metallic-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 62720
+      },
+      {
+        "src": "/cinematic/configurator/graphite-metallic-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 97790
+      },
+      {
+        "src": "/cinematic/configurator/graphite-metallic-1648.webp",
+        "width": 1648,
+        "height": 927,
+        "bytes": 143078
+      }
+    ]
+  },
+  "configurator/racing-red": {
+    "source": "assets/configurator/racing-red.png",
+    "original": "assets/originals/configurator/racing-red.png",
+    "sourceStatus": "approved; mismatched angle",
+    "role": "configurator",
+    "status": "alternate-angle",
+    "width": 1672,
+    "height": 941,
+    "alt": "Porsche 911 GT3 RS in Rot, aus einem frontaleren Blickwinkel",
+    "variants": [
+      {
+        "src": "/cinematic/configurator/racing-red-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 38434
+      },
+      {
+        "src": "/cinematic/configurator/racing-red-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 73174
+      },
+      {
+        "src": "/cinematic/configurator/racing-red-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 114256
+      },
+      {
+        "src": "/cinematic/configurator/racing-red-1648.webp",
+        "width": 1648,
+        "height": 927,
+        "bytes": 161622
+      }
+    ]
+  },
+  "configurator/white": {
+    "source": "assets/configurator/white.png",
+    "original": "assets/originals/configurator/white.png",
+    "sourceStatus": "approved",
+    "role": "configurator",
+    "status": "ready",
+    "width": 1670,
+    "height": 942,
+    "alt": "Porsche 911 GT3 RS in Weiß",
+    "variants": [
+      {
+        "src": "/cinematic/configurator/white-640.webp",
+        "width": 640,
+        "height": 361,
+        "bytes": 34796
+      },
+      {
+        "src": "/cinematic/configurator/white-960.webp",
+        "width": 960,
+        "height": 542,
+        "bytes": 65324
+      },
+      {
+        "src": "/cinematic/configurator/white-1280.webp",
+        "width": 1280,
+        "height": 722,
+        "bytes": 101548
+      },
+      {
+        "src": "/cinematic/configurator/white-1648.webp",
+        "width": 1648,
+        "height": 930,
+        "bytes": 139936
+      }
+    ]
+  },
+  "configurator/matte-black": {
+    "source": "assets/configurator/matte-black.png",
+    "original": "assets/originals/configurator/matte-black.png",
+    "sourceStatus": "approved",
+    "role": "configurator",
+    "status": "ready",
+    "width": 1670,
+    "height": 942,
+    "alt": "Porsche 911 GT3 RS in Mattschwarz",
+    "variants": [
+      {
+        "src": "/cinematic/configurator/matte-black-640.webp",
+        "width": 640,
+        "height": 361,
+        "bytes": 27694
+      },
+      {
+        "src": "/cinematic/configurator/matte-black-960.webp",
+        "width": 960,
+        "height": 542,
+        "bytes": 52148
+      },
+      {
+        "src": "/cinematic/configurator/matte-black-1280.webp",
+        "width": 1280,
+        "height": 722,
+        "bytes": 81356
+      },
+      {
+        "src": "/cinematic/configurator/matte-black-1648.webp",
+        "width": 1648,
+        "height": 930,
+        "bytes": 115000
+      }
+    ]
+  },
+  "atelier/01-interior": {
+    "source": "assets/atelier/01-interior.png",
+    "original": "assets/originals/atelier/01-interior.png",
+    "sourceStatus": "approved",
+    "role": "atelier",
+    "status": "ready",
+    "width": 1672,
+    "height": 941,
+    "alt": "Konzeptansicht eines abgedunkelten Ateliers mit Fahrzeug",
+    "variants": [
+      {
+        "src": "/cinematic/atelier/01-interior-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 28432
+      },
+      {
+        "src": "/cinematic/atelier/01-interior-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 52322
+      },
+      {
+        "src": "/cinematic/atelier/01-interior-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 81208
+      },
+      {
+        "src": "/cinematic/atelier/01-interior-1648.webp",
+        "width": 1648,
+        "height": 927,
+        "bytes": 115766
+      }
+    ]
+  },
+  "atelier/02-carbon-craft": {
+    "source": "assets/atelier/02-carbon-craft.png",
+    "original": "assets/originals/atelier/02-carbon-craft.png",
+    "sourceStatus": "approved",
+    "role": "atelier",
+    "status": "ready",
+    "width": 1671,
+    "height": 941,
+    "alt": "Konzeptmotiv zur Bearbeitung eines Carbonteils",
+    "variants": [
+      {
+        "src": "/cinematic/atelier/02-carbon-craft-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 32500
+      },
+      {
+        "src": "/cinematic/atelier/02-carbon-craft-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 58576
+      },
+      {
+        "src": "/cinematic/atelier/02-carbon-craft-1280.webp",
+        "width": 1280,
+        "height": 721,
+        "bytes": 83190
+      },
+      {
+        "src": "/cinematic/atelier/02-carbon-craft-1648.webp",
+        "width": 1648,
+        "height": 928,
+        "bytes": 115824
+      }
+    ]
+  },
+  "atelier/03-aero-installation": {
+    "source": "assets/atelier/03-aero-installation.png",
+    "original": "assets/originals/atelier/03-aero-installation.png",
+    "sourceStatus": "approved",
+    "role": "atelier",
+    "status": "ready",
+    "width": 1670,
+    "height": 941,
+    "alt": "Konzeptmotiv zur Montage am Bug eines Porsche",
+    "variants": [
+      {
+        "src": "/cinematic/atelier/03-aero-installation-640.webp",
+        "width": 640,
+        "height": 361,
+        "bytes": 34674
+      },
+      {
+        "src": "/cinematic/atelier/03-aero-installation-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 60772
+      },
+      {
+        "src": "/cinematic/atelier/03-aero-installation-1280.webp",
+        "width": 1280,
+        "height": 721,
+        "bytes": 90114
+      },
+      {
+        "src": "/cinematic/atelier/03-aero-installation-1648.webp",
+        "width": 1648,
+        "height": 929,
+        "bytes": 124810
+      }
+    ]
+  },
+  "atelier/04-carbon-detail": {
+    "source": "assets/atelier/04-carbon-detail.png",
+    "original": "assets/originals/atelier/04-carbon-detail.png",
+    "sourceStatus": "approved; detail on workbench, not isolated macro",
+    "role": "atelier",
+    "status": "ready",
+    "width": 1670,
+    "height": 941,
+    "alt": "Carbonteil auf einer Werkbank mit Zeichnungen",
+    "variants": [
+      {
+        "src": "/cinematic/atelier/04-carbon-detail-640.webp",
+        "width": 640,
+        "height": 361,
+        "bytes": 37646
+      },
+      {
+        "src": "/cinematic/atelier/04-carbon-detail-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 69676
+      },
+      {
+        "src": "/cinematic/atelier/04-carbon-detail-1280.webp",
+        "width": 1280,
+        "height": 721,
+        "bytes": 104782
+      },
+      {
+        "src": "/cinematic/atelier/04-carbon-detail-1648.webp",
+        "width": 1648,
+        "height": 929,
+        "bytes": 142534
+      }
+    ]
+  },
+  "atelier/05-alcantara-stitch": {
+    "source": "assets/atelier/05-alcantara-stitch.png",
+    "original": "assets/originals/atelier/05-alcantara-stitch.png",
+    "sourceStatus": "approved option 2",
+    "role": "atelier",
+    "status": "ready",
+    "width": 1672,
+    "height": 941,
+    "alt": "Rote Naht auf schwarzem Alcantara",
+    "variants": [
+      {
+        "src": "/cinematic/atelier/05-alcantara-stitch-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 24636
+      },
+      {
+        "src": "/cinematic/atelier/05-alcantara-stitch-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 44474
+      },
+      {
+        "src": "/cinematic/atelier/05-alcantara-stitch-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 66312
+      },
+      {
+        "src": "/cinematic/atelier/05-alcantara-stitch-1648.webp",
+        "width": 1648,
+        "height": 927,
+        "bytes": 90476
+      }
+    ]
+  },
+  "atelier/06-engineering-materials": {
+    "source": "assets/atelier/06-engineering-materials.png",
+    "original": "assets/originals/atelier/06-engineering-materials.png",
+    "sourceStatus": "approved",
+    "role": "atelier",
+    "status": "ready",
+    "width": 1670,
+    "height": 942,
+    "alt": "Lack- und Materialmuster neben einem schwarzen Rad",
+    "variants": [
+      {
+        "src": "/cinematic/atelier/06-engineering-materials-640.webp",
+        "width": 640,
+        "height": 361,
+        "bytes": 36374
+      },
+      {
+        "src": "/cinematic/atelier/06-engineering-materials-960.webp",
+        "width": 960,
+        "height": 542,
+        "bytes": 70088
+      },
+      {
+        "src": "/cinematic/atelier/06-engineering-materials-1280.webp",
+        "width": 1280,
+        "height": 722,
+        "bytes": 108942
+      },
+      {
+        "src": "/cinematic/atelier/06-engineering-materials-1648.webp",
+        "width": 1648,
+        "height": 930,
+        "bytes": 147540
+      }
+    ]
+  },
+  "finale/porsche-rear": {
+    "source": "assets/finale/porsche-rear.png",
+    "original": "assets/originals/finale/porsche-rear.png",
+    "sourceStatus": "approved",
+    "role": "finale",
+    "status": "ready",
+    "width": 1672,
+    "height": 941,
+    "alt": "Porsche 911 GT3 RS von hinten mit rotem Leuchtenband",
+    "variants": [
+      {
+        "src": "/cinematic/finale/porsche-rear-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 19332
+      },
+      {
+        "src": "/cinematic/finale/porsche-rear-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 36084
+      },
+      {
+        "src": "/cinematic/finale/porsche-rear-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 56574
+      },
+      {
+        "src": "/cinematic/finale/porsche-rear-1648.webp",
+        "width": 1648,
+        "height": 927,
+        "bytes": 80960
+      }
+    ]
+  },
+  "review-only/racing-red-near-side-candidate": {
+    "source": "review-only/racing-red-near-side-candidate.png",
+    "original": "references/review-only/racing-red-near-side-candidate.png",
+    "sourceStatus": "review only; not approved as final",
+    "role": "review-only",
+    "status": "reference-only",
+    "width": 1670,
+    "height": 942,
+    "alt": null,
+    "variants": []
+  },
+  "anatomy/01-headlight": {
+    "source": "assets/anatomy/01-headlight.png",
+    "original": "assets/originals/anatomy/01-headlight.png",
+    "sourceStatus": "recovered; visually matched to brief",
+    "role": "anatomy",
+    "status": "ready",
+    "width": 1672,
+    "height": 941,
+    "alt": "Nahaufnahme eines runden Porsche-Scheinwerfers",
+    "variants": [
+      {
+        "src": "/cinematic/anatomy/01-headlight-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 34110
+      },
+      {
+        "src": "/cinematic/anatomy/01-headlight-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 67650
+      },
+      {
+        "src": "/cinematic/anatomy/01-headlight-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 106378
+      },
+      {
+        "src": "/cinematic/anatomy/01-headlight-1648.webp",
+        "width": 1648,
+        "height": 927,
+        "bytes": 146502
+      }
+    ]
+  },
+  "anatomy/02-wheel-brake": {
+    "source": "assets/anatomy/02-wheel-brake.png",
+    "original": "assets/originals/anatomy/02-wheel-brake.png",
+    "sourceStatus": "recovered; visually matched to brief",
+    "role": "anatomy",
+    "status": "ready",
+    "width": 1671,
+    "height": 941,
+    "alt": "Schwarzes Rad mit gelochter Bremsscheibe und rotem Bremssattel",
+    "variants": [
+      {
+        "src": "/cinematic/anatomy/02-wheel-brake-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 31496
+      },
+      {
+        "src": "/cinematic/anatomy/02-wheel-brake-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 56140
+      },
+      {
+        "src": "/cinematic/anatomy/02-wheel-brake-1280.webp",
+        "width": 1280,
+        "height": 721,
+        "bytes": 86070
+      },
+      {
+        "src": "/cinematic/anatomy/02-wheel-brake-1648.webp",
+        "width": 1648,
+        "height": 928,
+        "bytes": 117612
+      }
+    ]
+  },
+  "anatomy/03-carbon-wing": {
+    "source": "assets/anatomy/03-carbon-wing.png",
+    "original": "assets/originals/anatomy/03-carbon-wing.png",
+    "sourceStatus": "recovered; visually matched to brief",
+    "role": "anatomy",
+    "status": "ready",
+    "width": 1671,
+    "height": 941,
+    "alt": "Carbon-Heckflügel mit GT3-RS-Schriftzug",
+    "variants": [
+      {
+        "src": "/cinematic/anatomy/03-carbon-wing-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 36154
+      },
+      {
+        "src": "/cinematic/anatomy/03-carbon-wing-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 69588
+      },
+      {
+        "src": "/cinematic/anatomy/03-carbon-wing-1280.webp",
+        "width": 1280,
+        "height": 721,
+        "bytes": 107734
+      },
+      {
+        "src": "/cinematic/anatomy/03-carbon-wing-1648.webp",
+        "width": 1648,
+        "height": 928,
+        "bytes": 154008
+      }
+    ]
+  },
+  "anatomy/04-rear-light": {
+    "source": "assets/anatomy/04-rear-light.png",
+    "original": "assets/originals/anatomy/04-rear-light.png",
+    "sourceStatus": "recovered; visually matched to brief",
+    "role": "anatomy",
+    "status": "ready",
+    "width": 1671,
+    "height": 941,
+    "alt": "Rotes Leuchtenband am Porsche-Heck",
+    "variants": [
+      {
+        "src": "/cinematic/anatomy/04-rear-light-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 31190
+      },
+      {
+        "src": "/cinematic/anatomy/04-rear-light-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 59414
+      },
+      {
+        "src": "/cinematic/anatomy/04-rear-light-1280.webp",
+        "width": 1280,
+        "height": 721,
+        "bytes": 92414
+      },
+      {
+        "src": "/cinematic/anatomy/04-rear-light-1648.webp",
+        "width": 1648,
+        "height": 928,
+        "bytes": 132534
+      }
+    ]
+  },
+  "anatomy/05-air-intake": {
+    "source": "assets/anatomy/05-air-intake.png",
+    "original": "assets/originals/anatomy/05-air-intake.png",
+    "sourceStatus": "recovered; visually matched to brief",
+    "role": "anatomy",
+    "status": "ready",
+    "width": 1670,
+    "height": 941,
+    "alt": "Seitlicher Carbon-Lufteinlass am Porsche",
+    "variants": [
+      {
+        "src": "/cinematic/anatomy/05-air-intake-640.webp",
+        "width": 640,
+        "height": 361,
+        "bytes": 35414
+      },
+      {
+        "src": "/cinematic/anatomy/05-air-intake-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 75692
+      },
+      {
+        "src": "/cinematic/anatomy/05-air-intake-1280.webp",
+        "width": 1280,
+        "height": 721,
+        "bytes": 115580
+      },
+      {
+        "src": "/cinematic/anatomy/05-air-intake-1648.webp",
+        "width": 1648,
+        "height": 929,
+        "bytes": 173160
+      }
+    ]
+  },
+  "anatomy/06-cockpit": {
+    "source": "assets/anatomy/06-cockpit.png",
+    "original": "assets/originals/anatomy/06-cockpit.png",
+    "sourceStatus": "recovered; visually matched to brief",
+    "role": "anatomy",
+    "status": "ready",
+    "width": 1670,
+    "height": 941,
+    "alt": "Porsche-Cockpit mit Lenkrad und roten Akzenten",
+    "variants": [
+      {
+        "src": "/cinematic/anatomy/06-cockpit-640.webp",
+        "width": 640,
+        "height": 361,
+        "bytes": 29430
+      },
+      {
+        "src": "/cinematic/anatomy/06-cockpit-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 52028
+      },
+      {
+        "src": "/cinematic/anatomy/06-cockpit-1280.webp",
+        "width": 1280,
+        "height": 721,
+        "bytes": 80270
+      },
+      {
+        "src": "/cinematic/anatomy/06-cockpit-1648.webp",
+        "width": 1648,
+        "height": 929,
+        "bytes": 114976
+      }
+    ]
+  },
+  "collection/01-porsche-911-gt3-rs": {
+    "source": "assets/collection/01-porsche-911-gt3-rs.png",
+    "original": "assets/originals/collection/01-porsche-911-gt3-rs.png",
+    "sourceStatus": "recovered; visually matched to brief",
+    "role": "collection",
+    "status": "ready",
+    "width": 1672,
+    "height": 941,
+    "alt": "Porsche 911 GT3 RS in dunkler Studiokulisse",
+    "variants": [
+      {
+        "src": "/cinematic/collection/01-porsche-911-gt3-rs-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 33448
+      },
+      {
+        "src": "/cinematic/collection/01-porsche-911-gt3-rs-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 64154
+      },
+      {
+        "src": "/cinematic/collection/01-porsche-911-gt3-rs-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 100470
+      },
+      {
+        "src": "/cinematic/collection/01-porsche-911-gt3-rs-1648.webp",
+        "width": 1648,
+        "height": 927,
+        "bytes": 147302
+      }
+    ]
+  },
+  "collection/02-bmw-m4-competition": {
+    "source": "assets/collection/02-bmw-m4-competition.png",
+    "original": "assets/originals/collection/02-bmw-m4-competition.png",
+    "sourceStatus": "recovered; visually matched to brief",
+    "role": "collection",
+    "status": "ready",
+    "width": 1671,
+    "height": 941,
+    "alt": "Schwarzer BMW M4 Competition in Dreiviertelansicht",
+    "variants": [
+      {
+        "src": "/cinematic/collection/02-bmw-m4-competition-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 31174
+      },
+      {
+        "src": "/cinematic/collection/02-bmw-m4-competition-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 60090
+      },
+      {
+        "src": "/cinematic/collection/02-bmw-m4-competition-1280.webp",
+        "width": 1280,
+        "height": 721,
+        "bytes": 91612
+      },
+      {
+        "src": "/cinematic/collection/02-bmw-m4-competition-1648.webp",
+        "width": 1648,
+        "height": 928,
+        "bytes": 130448
+      }
+    ]
+  },
+  "collection/03-mercedes-amg-gt-black-series": {
+    "source": "assets/collection/03-mercedes-amg-gt-black-series.png",
+    "original": "assets/originals/collection/03-mercedes-amg-gt-black-series.png",
+    "sourceStatus": "recovered; visually matched to brief",
+    "role": "collection",
+    "status": "ready",
+    "width": 1671,
+    "height": 941,
+    "alt": "Schwarzer Mercedes-AMG GT Black Series in Dreiviertelansicht",
+    "variants": [
+      {
+        "src": "/cinematic/collection/03-mercedes-amg-gt-black-series-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 33338
+      },
+      {
+        "src": "/cinematic/collection/03-mercedes-amg-gt-black-series-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 63566
+      },
+      {
+        "src": "/cinematic/collection/03-mercedes-amg-gt-black-series-1280.webp",
+        "width": 1280,
+        "height": 721,
+        "bytes": 101172
+      },
+      {
+        "src": "/cinematic/collection/03-mercedes-amg-gt-black-series-1648.webp",
+        "width": 1648,
+        "height": 928,
+        "bytes": 140534
+      }
+    ]
+  },
+  "collection/04-audi-rs6-avant": {
+    "source": "assets/collection/04-audi-rs6-avant.png",
+    "original": "assets/originals/collection/04-audi-rs6-avant.png",
+    "sourceStatus": "recovered; visually matched to brief",
+    "role": "collection",
+    "status": "ready",
+    "width": 1671,
+    "height": 941,
+    "alt": "Schwarzer Audi RS 6 Avant in Dreiviertelansicht",
+    "variants": [
+      {
+        "src": "/cinematic/collection/04-audi-rs6-avant-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 31954
+      },
+      {
+        "src": "/cinematic/collection/04-audi-rs6-avant-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 60516
+      },
+      {
+        "src": "/cinematic/collection/04-audi-rs6-avant-1280.webp",
+        "width": 1280,
+        "height": 721,
+        "bytes": 92488
+      },
+      {
+        "src": "/cinematic/collection/04-audi-rs6-avant-1648.webp",
+        "width": 1648,
+        "height": 928,
+        "bytes": 131704
+      }
+    ]
+  },
+  "hero/porsche-dark": {
+    "source": "assets/hero/porsche-dark.png",
+    "original": "assets/originals/hero/porsche-dark.png",
+    "sourceStatus": "recovered hero candidate; verify alignment",
+    "role": "hero",
+    "status": "audit-only",
+    "width": 1672,
+    "height": 941,
+    "alt": "Kontur eines Porsche 911 GT3 RS im Dunkeln",
+    "variants": []
+  },
+  "hero/porsche-lights": {
+    "source": "assets/hero/porsche-lights.png",
+    "original": "assets/originals/hero/porsche-lights.png",
+    "sourceStatus": "recovered hero candidate; verify alignment",
+    "role": "hero",
+    "status": "audit-only",
+    "width": 1672,
+    "height": 941,
+    "alt": "Porsche 911 GT3 RS mit hellen Scheinwerfern im dunklen Studio",
+    "variants": []
+  },
+  "design-reference/01-desktop-mobile": {
+    "source": "design-reference/01-desktop-mobile.png",
+    "original": "references/design-reference/01-desktop-mobile.png",
+    "sourceStatus": "design reference only",
+    "role": "design-reference",
+    "status": "reference-only",
+    "width": 1672,
+    "height": 941,
+    "alt": null,
+    "variants": []
+  },
+  "design-reference/02-section-concepts": {
+    "source": "design-reference/02-section-concepts.png",
+    "original": "references/design-reference/02-section-concepts.png",
+    "sourceStatus": "design reference only",
+    "role": "design-reference",
+    "status": "reference-only",
+    "width": 1199,
+    "height": 1312,
+    "alt": null,
+    "variants": []
+  },
+  "design-reference/03-section-alternative": {
+    "source": "design-reference/03-section-alternative.png",
+    "original": "references/design-reference/03-section-alternative.png",
+    "sourceStatus": "design reference only",
+    "role": "design-reference",
+    "status": "reference-only",
+    "width": 1536,
+    "height": 1024,
+    "alt": null,
+    "variants": []
+  }
+}

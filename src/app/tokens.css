@@ -1,0 +1,52 @@
+:root {
+  --color-obsidian: #090909;
+  --color-carbon: #1e2022;
+  --color-titanium: #73777a;
+  --color-porcelain: #f1f1f1;
+  --color-racing-red: #c32630;
+  --color-graphite: #43464a;
+  --color-text: var(--color-porcelain);
+  --color-text-secondary: #a4a6a8;
+  --color-surface: var(--color-obsidian);
+  --color-surface-raised: var(--color-carbon);
+  --color-border: #292b2d;
+  --color-control-border: var(--color-titanium);
+  --color-accent: var(--color-racing-red);
+  --color-focus: var(--color-porcelain);
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+  --page-gutter: clamp(1.25rem, 4vw, 4.5rem);
+  --content-width: 100rem;
+  --grid-gap: clamp(1rem, 2.5vw, 2.5rem);
+  --section-space: clamp(3.5rem, 7vw, 7rem);
+  --type-display: clamp(2.75rem, 7.5vw, 8rem);
+  --type-section: clamp(2.25rem, 4.6vw, 5.5rem);
+  --type-subheading: clamp(1.375rem, 2.2vw, 2rem);
+  --type-body: 1rem;
+  --type-control: .9375rem;
+  --type-caption: .75rem;
+  --leading-display: .97;
+  --leading-body: 1.7;
+  --tracking-display: -.055em;
+  --tracking-caption: .14em;
+  --control-height: 3rem;
+  --target-min: 2.75rem;
+  --stroke-thin: 1px;
+  --focus-width: 2px;
+  --duration-fast: 160ms;
+  --duration-normal: 280ms;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --radius-control: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration-fast: 0ms; --duration-normal: 0ms; }
+}

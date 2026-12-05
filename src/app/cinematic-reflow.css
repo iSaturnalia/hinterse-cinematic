@@ -1,0 +1,99 @@
+.ce-hero h1,
+.ce-hero-copy p,
+.ce-editorial-title,
+.ce-editorial-summary,
+.ce-comparison-labels span,
+.ce-collection-card h3,
+.ce-config-caption span,
+main .hs-index,
+.ce-contact .hs-field > label {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+main .hs-action > span,
+.ce-header .hs-header-action > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+main .hs-index,
+.ce-collection-controls {
+  flex-wrap: wrap;
+  column-gap: clamp(.35rem, 3vw, 1rem);
+}
+
+.ce-comparison-labels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(.35rem, 2vw, .75rem);
+}
+
+.ce-comparison-labels span:last-child { text-align: end; }
+
+.ce-header.hs-header {
+  height: auto;
+  min-height: var(--header-height);
+  gap: clamp(.5rem, 2vw, 1.5rem);
+}
+
+.ce-header .hs-desktop-nav {
+  min-width: 0;
+  flex-wrap: wrap;
+  row-gap: 0;
+}
+
+.ce-header .hs-header-action { flex: 0 1 auto; }
+
+.ce-header .hs-brand,
+.ce-footer--cinematic .hs-brand {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ce-header .hs-brand > span,
+.ce-footer--cinematic .hs-brand > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ce-header .hs-brand svg,
+.ce-footer--cinematic .hs-brand svg { flex: none; }
+
+.ce-config {
+  container-type: inline-size;
+}
+
+.ce-config-paints .hs-action { gap: clamp(.5rem, 3vw, 1.5rem); }
+
+@container (max-width: 57rem) {
+  .ce-config-grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+  .ce-config-break { display: none; }
+  .ce-config-controls { max-width: 26rem; width: 100%; }
+}
+
+@media (max-width: 900px) {
+  .ce-header .hs-brand {
+    gap: clamp(.25rem, 1.3vw, .75rem);
+    flex-shrink: 1;
+  }
+
+  .ce-header .hs-brand svg,
+  .ce-footer--cinematic .hs-brand svg { width: min(3rem, 11vw); }
+
+  .ce-header .hs-brand > span,
+  .ce-footer--cinematic .hs-brand > span {
+    padding-inline-start: clamp(.25rem, 1.5vw, .75rem);
+    letter-spacing: min(.2em, 1vw);
+  }
+
+  .ce-header .hs-menu-trigger {
+    flex: none;
+    width: clamp(44px, 16vw, var(--target-min));
+    height: clamp(44px, 16vw, var(--target-min));
+  }
+}
+
+@media (min-width: 701px) and (max-width: 900px) {
+  .ce-footer--cinematic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
